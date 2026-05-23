@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbletrainer",
+  "version": "${version}",
+  "name": "CobbleTrainer",
+  "description": "NPC Trainers for Cobblemon",
+  "authors": [
+    "TuNombre"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cobbletrainer/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cobbletrainer.CobbleTrainerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "fabric-language-kotlin": "*",
+    "cobblemon": ">=${cobblemon_version}",
+    "cobblemonnpcs": "*"
+  }
+}
